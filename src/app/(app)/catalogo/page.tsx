@@ -24,7 +24,7 @@ export default function Catalogo() {
             </h2>
             <table className="w-full text-left">
               <thead className="text-xs text-text-muted">
-                <tr><th className="px-4 py-2">Código</th><th>Numeral</th><th>Documento o evidencia</th><th>Aplica a</th><th className="pr-4">Periodicidad</th></tr>
+                <tr><th className="px-4 py-2">Código</th><th>Numeral</th><th>Documento o evidencia</th><th>Aplica a</th><th className="pr-4">Método PEC</th></tr>
               </thead>
               <tbody>
                 {reqs.map((r) => (
@@ -33,11 +33,11 @@ export default function Catalogo() {
                     <td className="py-2 pr-3 whitespace-nowrap">{r.numeral}</td>
                     <td className="py-2 pr-3">{r.texto}</td>
                     <td className="py-2 pr-3 whitespace-nowrap">
-                      {r.aplicabilidad.actividades.length > 0
-                        ? <Badge tono="info">Si aplica</Badge>
-                        : <Badge>{r.aplicabilidad.tamanos.join(" ")}</Badge>}
+                      {r.aplicabilidad.tamanos.length > 0 && <Badge>{r.aplicabilidad.tamanos.join(" ")}</Badge>}{" "}
+                      {r.aplicabilidad.actividades.length > 0 && <Badge tono="info">Si realiza la actividad</Badge>}
+                      {r.tipo === "Plataforma" && <Badge>Regla de la plataforma</Badge>}
                     </td>
-                    <td className="py-2 pr-4 text-text-muted">{r.periodicidad.texto}</td>
+                    <td className="py-2 pr-4 text-text-muted">{r.metodo_pec ?? "—"}</td>
                   </tr>
                 ))}
               </tbody>

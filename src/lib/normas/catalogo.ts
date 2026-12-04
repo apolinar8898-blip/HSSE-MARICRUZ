@@ -8,7 +8,9 @@ export interface Requisito {
   texto: string;
   tipo: string | null;
   aplicabilidad: Aplicabilidad;
-  periodicidad: { tipo: string; cada_dias: number | null; texto: string };
+  periodicidad: { tipo: string; cada_dias: number | null; texto: string } | null;
+  metodo_pec: string | null;
+  capitulo: string;
   evidencia_esperada: string | null;
   publicable: boolean;
   todo_validar: boolean;

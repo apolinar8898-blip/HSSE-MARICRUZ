@@ -54,16 +54,24 @@ on conflict (norma_id, clave) do update set titulo = excluded.titulo, orden = ex
   partes.push(
     `update public.normas set activa = (version_semilla = ${q(n.version_semilla)}) where clave = ${q(n.clave)};`,
   );
-  for (const r of s.requisitos) {
-    const carpetaId = `(select id from public.carpetas where norma_id = ${normaId} and clave = ${q(r.carpeta)})`;
-    partes.push(
-      `insert into public.requisitos (norma_id, carpeta_id, codigo, numeral, texto, tipo, aplicabilidad, periodicidad,
+  // Un solo insert con todas las filas: el archivo queda pequeño para pegarlo en el editor SQL.
+  const filas = s.requisitos.map((r) =>
+    `(${q(r.carpeta)}, ${q(r.codigo)}, ${q(r.numeral)}, ${q(r.texto)}, ${q(r.tipo)}, ${j(r.aplicabilidad)}, ${j(r.periodicidad)},
+  ${q(r.fuente_periodicidad)}, ${q(r.elabora_sugerido)}, ${q(r.aprueba_sugerido)}, ${q(r.evidencia_esperada)}, ${q(r.notas)},
+  ${r.todo_validar ? "true" : "false"}, ${q(r.validacion)}, ${r.publicable ? "true" : "false"}, ${q(r.metodo_pec)}, ${q(r.capitulo)})`,
+  );
+  partes.push(
+    `insert into public.requisitos (norma_id, carpeta_id, codigo, numeral, texto, tipo, aplicabilidad, periodicidad,
   fuente_periodicidad, elabora_sugerido, aprueba_sugerido, evidencia_esperada, notas, todo_validar, validacion, publicable,
   metodo_pec, capitulo)
-values (${normaId}, ${carpetaId}, ${q(r.codigo)}, ${q(r.numeral)}, ${q(r.texto)}, ${q(r.tipo)}, ${j(r.aplicabilidad)},
-  ${j(r.periodicidad)}, ${q(r.fuente_periodicidad)}, ${q(r.elabora_sugerido)}, ${q(r.aprueba_sugerido)},
-  ${q(r.evidencia_esperada)}, ${q(r.notas)}, ${r.todo_validar ? "true" : "false"}, ${q(r.validacion)}, ${r.publicable ? "true" : "false"},
-  ${q(r.metodo_pec)}, ${q(r.capitulo)})
+select c.norma_id, c.id, v.codigo, v.numeral, v.texto, v.tipo, v.aplicabilidad, v.periodicidad, v.fuente_periodicidad,
+  v.elabora_sugerido, v.aprueba_sugerido, v.evidencia_esperada, v.notas, v.todo_validar, v.validacion, v.publicable,
+  v.metodo_pec, v.capitulo
+from (values
+${filas.join(",\n")}
+) as v(carpeta, codigo, numeral, texto, tipo, aplicabilidad, periodicidad, fuente_periodicidad, elabora_sugerido,
+  aprueba_sugerido, evidencia_esperada, notas, todo_validar, validacion, publicable, metodo_pec, capitulo)
+join public.carpetas c on c.norma_id = ${normaId} and c.clave = v.carpeta
 on conflict (norma_id, codigo) do update set carpeta_id = excluded.carpeta_id, numeral = excluded.numeral,
   texto = excluded.texto, tipo = excluded.tipo, aplicabilidad = excluded.aplicabilidad,
   periodicidad = excluded.periodicidad, fuente_periodicidad = excluded.fuente_periodicidad,
@@ -71,8 +79,7 @@ on conflict (norma_id, codigo) do update set carpeta_id = excluded.carpeta_id, n
   evidencia_esperada = excluded.evidencia_esperada, notas = excluded.notas, todo_validar = excluded.todo_validar,
   validacion = excluded.validacion, publicable = excluded.publicable,
   metodo_pec = excluded.metodo_pec, capitulo = excluded.capitulo;`,
-    );
-  }
+  );
   // Criterios y carpetas que ya no están en la semilla: baja lógica, y dejan de aplicar en las obras.
   const codigos = s.requisitos.map((r) => q(r.codigo)).join(", ");
   const claves = s.carpetas.map((c) => q(c.clave)).join(", ");

@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "semilla:generar": "tsx scripts/matriz-a-semilla.ts",
+    "semilla:generar": "tsx scripts/catalogo-a-semilla.ts",
     "typecheck": "tsc --noEmit",
     "semilla:sql": "tsx scripts/semilla-a-sql.ts",
     "test:bd": "bash scripts/probar-bd.sh"

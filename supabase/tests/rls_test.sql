@@ -60,12 +60,18 @@ declare antes int; con_excavacion int; pequena int;
 begin
   select count(*) into antes from public.cumplimiento_requisito
     where obra_id = '30000000-0000-0000-0000-0000000000a1' and aplica;
-  assert antes = (select count(*) from public.requisitos where deleted_at is null and aplicabilidad->'tamanos' ? 'G'), 'aplicables de obra grande';
+  assert antes = (select count(*) from public.requisitos where deleted_at is null and aplicabilidad->'tamanos' ? 'G'
+    and jsonb_array_length(aplicabilidad->'actividades') = 0), 'aplicables de obra grande sin actividades';
   update public.obras set actividades_riesgo = array['excavaciones'] where nombre = 'Torre A';
   select count(*) into con_excavacion from public.cumplimiento_requisito
     where obra_id = '30000000-0000-0000-0000-0000000000a1' and aplica;
   assert con_excavacion = antes + (select count(*) from public.requisitos
-    where deleted_at is null and aplicabilidad->'actividades' ? 'excavaciones'), 'declarar excavaciones activa sus requisitos';
+    where deleted_at is null and aplicabilidad->'actividades' ? 'excavaciones' and aplicabilidad->'tamanos' ? 'G'),
+    'declarar excavaciones activa sus requisitos';
+  assert not public.requisito_aplica('{"tamanos":["M","G"],"actividades":["gruas"]}', 'pequena', array['gruas']),
+    'MG · SA no aplica a obra pequeña aunque declare la actividad';
+  assert not public.requisito_aplica('{"tamanos":[],"actividades":[]}', 'grande', '{}'),
+    'reglas de la plataforma no aplican';
   update public.obras set superficie_m2 = 100, altura_m = 3 where nombre = 'Torre A';
   select count(*) into pequena from public.cumplimiento_requisito
     where obra_id = '30000000-0000-0000-0000-0000000000a1' and aplica;

@@ -25,7 +25,7 @@ Fase 0 (preparación):
 - Esquema de base de datos multi-norma con RLS, flujo de aprobación y bitácora inmutable
   (`supabase/migrations/`).
 - Catálogo NOM-031: 96 requisitos en 20 carpetas, validados por la especialista
-  (`seed/normas/nom031.json`, generado desde `docs/matriz-nom031.xlsx`).
+  (`seed/normas/nom031.json`, generado desde `docs/catalogo-nom031-v04.xlsx`, hoja "Catálogo", 446 criterios).
 - Interfaz inicial con los tokens visuales: panel, catálogo, clasificador de obra e inicio de sesión.
 - Pruebas: clasificación (Vitest) y reglas de negocio y RLS en Postgres (`supabase/tests/`).
 
@@ -33,8 +33,8 @@ Fase 0 (preparación):
 
 | Ruta | Contenido |
 | --- | --- |
-| `docs/matriz-nom031.xlsx` | Matriz documental fuente (la edita la especialista) |
-| `scripts/matriz-a-semilla.ts` | xlsx → `seed/normas/nom031.json` |
+| `docs/catalogo-nom031-v04.xlsx` | Catálogo oficial de criterios v0.4 (la especialista llena "Validación Maricruz") |
+| `scripts/catalogo-a-semilla.ts` | xlsx → `seed/normas/nom031.json` |
 | `scripts/semilla-a-sql.ts` | `seed/normas/*.json` → `supabase/seed.sql` |
 | `supabase/migrations/` | Esquema, RLS, triggers, vistas de % de cumplimiento, bucket de almacenamiento |
 | `supabase/tests/` | Simulador mínimo de Supabase y pruebas SQL |
@@ -74,7 +74,7 @@ Usa un proyecto de Supabase distinto para desarrollo, staging y producción.
    npx supabase db push
    ```
 3. Carga la semilla de normas: ejecuta `supabase/seed.sql` en el editor SQL de Supabase, o
-   `psql "<cadena de conexión>" -f supabase/seed.sql`. Es idempotente: se puede volver a correr al actualizar la matriz.
+   `psql "<cadena de conexión>" -f supabase/seed.sql`. Es idempotente: se puede volver a correr al actualizar el catálogo.
 4. En Authentication → URL Configuration pon como Site URL la dirección de Vercel y agrega
    `https://<tu-dominio>/auth/callback` en Redirect URLs. Desactiva el registro abierto
    (Authentication → Providers → Email → "Allow new users to sign up"): el acceso es solo por invitación.
@@ -87,7 +87,7 @@ Usa un proyecto de Supabase distinto para desarrollo, staging y producción.
 ### Actualizar el contenido normativo
 
 ```bash
-# 1. Reemplaza docs/matriz-nom031.xlsx con la versión revisada por la especialista
+# 1. Reemplaza docs/catalogo-nom031-v04.xlsx con la versión revisada por la especialista
 npm run semilla:generar   # xlsx → seed/normas/nom031.json
 npm run semilla:sql       # json → supabase/seed.sql
 # 2. Ejecuta supabase/seed.sql en cada entorno

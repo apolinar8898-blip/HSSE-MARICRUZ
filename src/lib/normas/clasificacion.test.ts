@@ -31,4 +31,13 @@ describe("requisitoAplica", () => {
     expect(requisitoAplica({ tamanos: [], actividades: ["excavaciones"] }, "grande", [])).toBe(false);
     expect(requisitoAplica({ tamanos: [], actividades: ["excavaciones"] }, "pequena", ["excavaciones"])).toBe(true);
   });
+  it("tamaño y actividad a la vez (MG · SA)", () => {
+    const ap = { tamanos: ["M", "G"] as ("M" | "G")[], actividades: ["gruas"] };
+    expect(requisitoAplica(ap, "pequena", ["gruas"])).toBe(false);
+    expect(requisitoAplica(ap, "mediana", [])).toBe(false);
+    expect(requisitoAplica(ap, "mediana", ["gruas"])).toBe(true);
+  });
+  it("reglas de la plataforma no aplican a obras", () => {
+    expect(requisitoAplica({ tamanos: [], actividades: [] }, "grande", [])).toBe(false);
+  });
 });

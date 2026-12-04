@@ -48,14 +48,20 @@ export interface Aplicabilidad {
   actividades: string[]; // vacío = no depende de actividad
 }
 
-/** ¿Un requisito aplica a una obra con esta clasificación y actividades declaradas? */
+/**
+ * ¿Un requisito aplica a una obra con esta clasificación y actividades declaradas?
+ * Debe cumplirse el tamaño (si se indica) y, si el criterio depende de una
+ * actividad (SA), la obra debe declarar al menos una de ellas.
+ * Sin tamaños ni actividades (reglas de la plataforma) no aplica.
+ */
 export function requisitoAplica(
   ap: Aplicabilidad,
   clasificacion: Clasificacion,
   actividadesObra: string[],
 ): boolean {
-  if (ap.actividades.length > 0) {
-    return ap.actividades.some((a) => actividadesObra.includes(a));
-  }
-  return ap.tamanos.includes(CODIGO_CLASIFICACION[clasificacion]);
+  const porActividad = ap.actividades.length === 0 || ap.actividades.some((a) => actividadesObra.includes(a));
+  const porTamano = ap.tamanos.length === 0
+    ? ap.actividades.length > 0
+    : ap.tamanos.includes(CODIGO_CLASIFICACION[clasificacion]);
+  return porActividad && porTamano;
 }
