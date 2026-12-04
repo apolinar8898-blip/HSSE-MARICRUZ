@@ -29,7 +29,7 @@ function FormularioLogin() {
   }, [router]);
   const [correo, setCorreo] = useState("");
   const [codigo, setCodigo] = useState("");
-  const [paso, setPaso] = useState<"correo" | "codigo">("correo");
+  const [paso, setPaso] = useState<"correo" | "enviado" | "codigo">("correo");
   const [ocupado, setOcupado] = useState(false);
   const [mensaje, setMensaje] = useState<{ tipo: "ok" | "error"; texto: string } | null>(
     errorEnlace ? { tipo: "error", texto: "El enlace no fue válido o ya se usó. Pide uno nuevo o entra con el código del correo." } : null,
@@ -47,8 +47,8 @@ function FormularioLogin() {
       setMensaje({ tipo: "error", texto: "No se pudo enviar el correo. Verifica que tu usuario esté invitado." });
       return;
     }
-    setPaso("codigo");
-    setMensaje({ tipo: "ok", texto: "Te enviamos un correo. Abre el enlace desde cualquier dispositivo; si el correo trae un código de 6 dígitos, también puedes escribirlo aquí." });
+    setPaso("enviado");
+    setMensaje(null);
   }
 
   async function verificar(e: React.FormEvent) {
@@ -73,6 +73,13 @@ function FormularioLogin() {
               <input type="email" required value={correo} onChange={(e) => setCorreo(e.target.value)} className={campo} /></label>
             <button disabled={ocupado} className={boton}>{ocupado ? "Enviando…" : "Enviar acceso por correo"}</button>
           </form>
+        ) : paso === "enviado" ? (
+          <div className="space-y-3">
+            <p className="text-success">Te enviamos un correo a {correo}.</p>
+            <p>Abre el enlace &quot;Sign in&quot; del correo, en esta computadora o en tu celular. Ya puedes cerrar esta pestaña.</p>
+            <button type="button" className="text-accent hover:underline" onClick={() => setPaso("correo")}>No me llegó: enviar de nuevo</button>
+            <button type="button" className="block text-sm text-text-muted hover:underline" onClick={() => setPaso("codigo")}>Mi correo trae un código de 6 dígitos</button>
+          </div>
         ) : (
           <form onSubmit={verificar} className="space-y-4">
             <label className="block space-y-1"><span className="text-text-muted">Código del correo</span>
