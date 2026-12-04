@@ -78,7 +78,10 @@ Usa un proyecto de Supabase distinto para desarrollo, staging y producción.
 4. En Authentication → URL Configuration pon como Site URL la dirección de Vercel y agrega
    `https://<tu-dominio>/auth/callback` en Redirect URLs. Desactiva el registro abierto
    (Authentication → Providers → Email → "Allow new users to sign up"): el acceso es solo por invitación.
-5. Programa el vencimiento diario (Database → Cron): `select public.marcar_vencidos();` a las 12:00 UTC
+5. En Authentication → Emails → Templates pega las plantillas de `docs/correos/`: `magic-link.html` en
+   "Magic Link" e `invitacion.html` en "Invite user". Usan `/auth/confirm?token_hash=…`, que funciona aunque el
+   correo se abra en otro dispositivo (por ejemplo, Gmail en el celular), e incluyen el código de 6 dígitos.
+6. Programa el vencimiento diario (Database → Cron): `select public.marcar_vencidos();` a las 12:00 UTC
    (06:00 en Ciudad de México).
 
 ### Actualizar el contenido normativo
