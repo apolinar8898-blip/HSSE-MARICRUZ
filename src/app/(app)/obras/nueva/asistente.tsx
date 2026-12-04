@@ -19,9 +19,10 @@ const ROLES = [
 ] as const;
 type Rol = (typeof ROLES)[number][0];
 
-export function AsistenteAlta({ empresas, organizaciones, actividades }: {
+export function AsistenteAlta({ empresas, organizaciones, actividades, errorPermisos }: {
   empresas: { id: string; razon_social: string }[];
   organizaciones: { organizacion_id: string; nombre: string }[];
+  errorPermisos?: string | null;
   actividades: { clave: string; nombre: string }[];
 }) {
   const router = useRouter();
@@ -98,7 +99,13 @@ export function AsistenteAlta({ empresas, organizaciones, actividades }: {
                   </select>
                 </label>
               )
-            ) : !puedeCrearEmpresa ? <p className="text-danger">Solo CRECÍ puede dar de alta empresas nuevas.</p> : (
+            ) : !puedeCrearEmpresa ? (
+              <p className="text-danger">
+                {errorPermisos
+                  ? `No se pudieron comprobar tus permisos en la base de datos (${errorPermisos}). Revisa que estén aplicadas todas las migraciones.`
+                  : "Solo CRECÍ puede dar de alta empresas nuevas."}
+              </p>
+            ) : (
               <div className="grid grid-cols-2 gap-4">
                 <label className="col-span-2 space-y-1"><span className="text-text-muted">Razón social</span>
                   <input className={campo} value={nueva.razon_social} onChange={(e) => setNueva({ ...nueva, razon_social: e.target.value })} placeholder="Constructora Ejemplo, S.A. de C.V." /></label>

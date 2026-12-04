@@ -4,7 +4,7 @@ import { AsistenteAlta } from "./asistente";
 
 export default async function NuevaObra() {
   const supabase = await supabaseServidor();
-  const [{ data: empresas }, { data: organizaciones }] = await Promise.all([
+  const [{ data: empresas }, { data: organizaciones, error: errorPermisos }] = await Promise.all([
     supabase.from("empresas").select("id, razon_social").order("razon_social"),
     supabase.rpc("puedo_crear_empresas"),
   ]);
@@ -18,6 +18,7 @@ export default async function NuevaObra() {
         empresas={(empresas ?? []) as { id: string; razon_social: string }[]}
         organizaciones={(organizaciones ?? []) as { organizacion_id: string; nombre: string }[]}
         actividades={NOM031.actividades}
+        errorPermisos={errorPermisos ? `${errorPermisos.code ?? ""} ${errorPermisos.message}`.trim() : null}
       />
     </div>
   );
