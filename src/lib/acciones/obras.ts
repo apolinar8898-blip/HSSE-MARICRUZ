@@ -1,4 +1,5 @@
 "use server";
+import { randomUUID } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { supabaseServidor } from "@/lib/supabase/servidor";
@@ -44,27 +45,28 @@ export async function crearObra(entrada: AltaObraEntrada): Promise<Resultado<{ o
 
   let empresaId: string;
   if (d.empresa.tipo === "nueva") {
-    const { data, error } = await supabase
-      .from("empresas")
-      .insert({
-        organizacion_id: d.empresa.organizacion_id,
-        razon_social: d.empresa.razon_social,
-        rfc: d.empresa.rfc || null,
-        registro_patronal_imss: d.empresa.registro_patronal_imss || null,
-        es_demo: d.empresa.es_demo,
-        created_by: auth.user.id,
-      })
-      .select("id")
-      .single();
+    // El id se genera aquí: un insert con RETURNING falla por RLS porque la política de
+    // lectura no ve la fila recién creada dentro de la misma sentencia.
+    empresaId = randomUUID();
+    const { error } = await supabase.from("empresas").insert({
+      id: empresaId,
+      organizacion_id: d.empresa.organizacion_id,
+      razon_social: d.empresa.razon_social,
+      rfc: d.empresa.rfc || null,
+      registro_patronal_imss: d.empresa.registro_patronal_imss || null,
+      es_demo: d.empresa.es_demo,
+      created_by: auth.user.id,
+    });
     if (error) return { ok: false, error: `No se pudo crear la empresa: ${error.message}` };
-    empresaId = data.id;
   } else {
     empresaId = d.empresa.id;
   }
 
-  const { data: obra, error: eObra } = await supabase
+  const obra = { id: randomUUID() };
+  const { error: eObra } = await supabase
     .from("obras")
     .insert({
+      id: obra.id,
       empresa_id: empresaId,
       nombre: d.obra.nombre,
       domicilio: d.obra.domicilio || null,
@@ -74,9 +76,7 @@ export async function crearObra(entrada: AltaObraEntrada): Promise<Resultado<{ o
       fecha_inicio: d.obra.fecha_inicio || null,
       actividades_riesgo: d.actividades,
       created_by: auth.user.id,
-    })
-    .select("id")
-    .single();
+    });
   if (eObra) return { ok: false, error: `No se pudo crear la obra: ${eObra.message}` };
 
   // La obra adopta la versión vigente de la NOM-031 (más adelante: elegir normas en el asistente).

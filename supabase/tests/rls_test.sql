@@ -230,4 +230,20 @@ do $$ begin
   end;
 end $$;
 
+-- 99. Alta guiada como la hace la app: super_admin crea empresa, obra y norma (sin RETURNING).
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000001';
+insert into public.empresas (id, organizacion_id, razon_social, es_demo)
+values ('20000000-0000-0000-0000-000000000099', '10000000-0000-0000-0000-000000000001', 'Alta guiada', true);
+insert into public.obras (id, empresa_id, nombre, superficie_m2, altura_m)
+values ('30000000-0000-0000-0000-000000000099', '20000000-0000-0000-0000-000000000099', 'Obra alta', 400, 5);
+insert into public.obra_norma (obra_id, norma_id, empresa_id)
+select '30000000-0000-0000-0000-000000000099', id, '20000000-0000-0000-0000-000000000099'
+from public.normas where activa;
+do $$ begin
+  assert (select count(*) from public.cumplimiento_requisito
+          where obra_id = '30000000-0000-0000-0000-000000000099' and aplica) > 0, 'la obra nueva recibe su checklist';
+end $$;
+reset role;
+
 select 'OK: todas las pruebas pasaron' as resultado;
