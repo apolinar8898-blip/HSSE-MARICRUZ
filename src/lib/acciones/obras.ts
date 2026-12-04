@@ -15,6 +15,7 @@ const AltaObra = z.object({
       razon_social: z.string().trim().min(2),
       rfc: z.string().trim().max(13).optional(),
       registro_patronal_imss: z.string().trim().optional(),
+      es_demo: z.boolean().default(false),
     }),
   ]),
   obra: z.object({
@@ -50,6 +51,7 @@ export async function crearObra(entrada: AltaObraEntrada): Promise<Resultado<{ o
         razon_social: d.empresa.razon_social,
         rfc: d.empresa.rfc || null,
         registro_patronal_imss: d.empresa.registro_patronal_imss || null,
+        es_demo: d.empresa.es_demo,
         created_by: auth.user.id,
       })
       .select("id")

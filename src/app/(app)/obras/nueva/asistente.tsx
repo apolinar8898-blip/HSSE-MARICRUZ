@@ -32,7 +32,7 @@ export function AsistenteAlta({ empresas, organizaciones, actividades }: {
   const puedeCrearEmpresa = organizaciones.length > 0;
   const [modoEmpresa, setModoEmpresa] = useState<"existente" | "nueva">(empresas.length > 0 ? "existente" : "nueva");
   const [empresaId, setEmpresaId] = useState(empresas[0]?.id ?? "");
-  const [nueva, setNueva] = useState({ organizacion_id: organizaciones[0]?.organizacion_id ?? "", razon_social: "", rfc: "", registro_patronal_imss: "" });
+  const [nueva, setNueva] = useState({ organizacion_id: organizaciones[0]?.organizacion_id ?? "", razon_social: "", rfc: "", registro_patronal_imss: "", es_demo: false });
   const [obra, setObra] = useState({ nombre: "", domicilio: "", superficie_m2: "", altura_m: "", etapa: "", fecha_inicio: "" });
   const [acts, setActs] = useState<string[]>([]);
   const [invs, setInvs] = useState<{ correo: string; rol: Rol }[]>([]);
@@ -106,6 +106,10 @@ export function AsistenteAlta({ empresas, organizaciones, actividades }: {
                   <input className={campo} maxLength={13} value={nueva.rfc} onChange={(e) => setNueva({ ...nueva, rfc: e.target.value.toUpperCase() })} /></label>
                 <label className="space-y-1"><span className="text-text-muted">Registro patronal IMSS</span>
                   <input className={campo} value={nueva.registro_patronal_imss} onChange={(e) => setNueva({ ...nueva, registro_patronal_imss: e.target.value })} /></label>
+                <label className="col-span-2 flex items-start gap-2">
+                  <input type="checkbox" className="mt-1" checked={nueva.es_demo} onChange={(e) => setNueva({ ...nueva, es_demo: e.target.checked })} />
+                  <span>Empresa demo (para pruebas). Recibe todos los criterios del catálogo marcados &quot;Sin validar&quot;; una empresa real solo recibe los validados por la especialista.</span>
+                </label>
               </div>
             )}
           </>
