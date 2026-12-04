@@ -11,7 +11,7 @@ export default function Login() {
     setEstado("enviando");
     const { error } = await supabaseNavegador().auth.signInWithOtp({
       email: correo,
-      options: { emailRedirectTo: `${location.origin}/`, shouldCreateUser: false },
+      options: { emailRedirectTo: `${location.origin}/auth/callback`, shouldCreateUser: false },
     });
     setEstado(error ? "error" : "enviado");
   }

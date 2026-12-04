@@ -176,6 +176,28 @@ do $$ begin
   assert (select count(*) from storage.objects) = 1, 'residente sí lee el original';
 end $$;
 
+-- 9b. Bandeja de revisión: nadie ve lo propio; el administrador de A sí lo ve
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000d';
+do $$ begin
+  assert (select count(*) from public.v_pendientes_revision) = 0, 'SST no ve su propia versión en la bandeja';
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000a';
+do $$ begin
+  assert (select count(*) from public.v_pendientes_revision) = 1, 'admin A ve la versión de SST pendiente';
+  assert 'aprobar' = any(array(select public.mis_permisos_obra('30000000-0000-0000-0000-0000000000a1'))), 'admin A puede aprobar';
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-00000000000e';
+do $$ begin
+  assert (select count(*) from public.v_pendientes_revision) = 0, 'admin B no ve pendientes de A';
+end $$;
+
+-- 9c. Perfil automático al crear usuario
+reset role;
+insert into auth.users (id, email) values ('00000000-0000-0000-0000-000000000099', 'nuevo@demo.mx');
+do $$ begin
+  assert exists (select 1 from public.perfiles where correo = 'nuevo@demo.mx'), 'se crea el perfil';
+end $$;
+
 -- 10. Bitácora inmutable, incluso para el dueño de la base
 reset role;
 do $$ begin

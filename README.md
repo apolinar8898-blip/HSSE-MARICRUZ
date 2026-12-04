@@ -8,6 +8,18 @@ Unidades del Sistema Internacional (m, m², m³, kg, °C). Fechas DD/MM/AAAA, zo
 
 ## Estado
 
+Fase 1 (MVP), primera entrega:
+
+- Inicio de sesión con enlace mágico y protección de rutas (`src/proxy.ts`).
+- Alta guiada de 4 pasos: empresa → obra (superficie en m², altura en m, clasificación automática) →
+  actividades de riesgo → invitación de usuarios.
+- Detalle de obra: checklist por numeral con % de cumplimiento; "Cumple" exige un documento vigente ligado y
+  "No aplica" exige justificación.
+- Nube documental por carpeta: carga de hasta 50 MB con huella SHA-256, versiones que nunca se sobrescriben,
+  envío a revisión, historial y descarga con URL temporal registrada en bitácora.
+- Bandeja "Pendientes de mi revisión" con aprobar o rechazar (quien sube no aprueba).
+- Panel con semáforo global y por obra.
+
 Fase 0 (preparación):
 
 - Esquema de base de datos multi-norma con RLS, flujo de aprobación y bitácora inmutable
@@ -48,6 +60,7 @@ Sin llaves de Supabase funcionan el panel, el catálogo y el clasificador; el in
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase → Project Settings → API |
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase → Project Settings → API |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API (solo servidor) |
+| `NEXT_PUBLIC_SITE_URL` | URL de Vercel, p. ej. `https://hsse-maricruz.vercel.app` (enlaces de invitación) |
 | `RESEND_API_KEY` | resend.com (alertas por correo, fase 2) |
 
 Usa un proyecto de Supabase distinto para desarrollo, staging y producción.
@@ -62,7 +75,10 @@ Usa un proyecto de Supabase distinto para desarrollo, staging y producción.
    ```
 3. Carga la semilla de normas: ejecuta `supabase/seed.sql` en el editor SQL de Supabase, o
    `psql "<cadena de conexión>" -f supabase/seed.sql`. Es idempotente: se puede volver a correr al actualizar la matriz.
-4. Programa el vencimiento diario (Database → Cron): `select public.marcar_vencidos();` a las 12:00 UTC
+4. En Authentication → URL Configuration pon como Site URL la dirección de Vercel y agrega
+   `https://<tu-dominio>/auth/callback` en Redirect URLs. Desactiva el registro abierto
+   (Authentication → Providers → Email → "Allow new users to sign up"): el acceso es solo por invitación.
+5. Programa el vencimiento diario (Database → Cron): `select public.marcar_vencidos();` a las 12:00 UTC
    (06:00 en Ciudad de México).
 
 ### Actualizar el contenido normativo
