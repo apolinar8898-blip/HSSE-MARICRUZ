@@ -1,7 +1,18 @@
 "use client";
-import { Suspense, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import { createClient } from "@supabase/supabase-js";
 import { supabaseNavegador } from "@/lib/supabase/navegador";
+
+/**
+ * Cliente solo para pedir el correo, con flujo "implicit": el enlace de la plantilla por defecto de
+ * Supabase regresa los tokens en la URL y funciona aunque se abra en otro dispositivo. (El flujo PKCE
+ * solo funciona en el navegador que pidió el correo, y en el plan gratis no se puede editar la plantilla.)
+ */
+const clienteCorreo = () =>
+  createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, {
+    auth: { flowType: "implicit", persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+  });
 
 export default function Login() {
   return <Suspense><FormularioLogin /></Suspense>;
@@ -10,6 +21,12 @@ export default function Login() {
 function FormularioLogin() {
   const router = useRouter();
   const errorEnlace = useSearchParams().get("error") === "enlace";
+
+  // Si Supabase regresó al sitio sin pasar por /auth/entrar (Redirect URLs sin esa ruta), los tokens
+  // llegan aquí en el fragmento: se reenvían a /auth/entrar.
+  useEffect(() => {
+    if (window.location.hash.includes("access_token=")) router.replace(`/auth/entrar${window.location.hash}`);
+  }, [router]);
   const [correo, setCorreo] = useState("");
   const [codigo, setCodigo] = useState("");
   const [paso, setPaso] = useState<"correo" | "codigo">("correo");
@@ -21,9 +38,9 @@ function FormularioLogin() {
   async function enviar(e: React.FormEvent) {
     e.preventDefault();
     setOcupado(true);
-    const { error } = await supabaseNavegador().auth.signInWithOtp({
+    const { error } = await clienteCorreo().auth.signInWithOtp({
       email: correo,
-      options: { emailRedirectTo: `${location.origin}/auth/callback`, shouldCreateUser: false },
+      options: { emailRedirectTo: `${location.origin}/auth/entrar`, shouldCreateUser: false },
     });
     setOcupado(false);
     if (error) {
@@ -31,7 +48,7 @@ function FormularioLogin() {
       return;
     }
     setPaso("codigo");
-    setMensaje({ tipo: "ok", texto: "Te enviamos un correo. Abre el enlace en este mismo navegador o escribe aquí el código de 6 dígitos." });
+    setMensaje({ tipo: "ok", texto: "Te enviamos un correo. Abre el enlace desde cualquier dispositivo; si el correo trae un código de 6 dígitos, también puedes escribirlo aquí." });
   }
 
   async function verificar(e: React.FormEvent) {
