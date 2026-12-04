@@ -1,0 +1,2881 @@
+{
+  "norma": {
+    "clave": "NOM-031-STPS-2011",
+    "titulo": "Construcción – Condiciones de seguridad y salud en el trabajo",
+    "fecha_dof": "2011-05-04",
+    "fuente": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5188292",
+    "version_semilla": "2026-12-04"
+  },
+  "reglas_aplicabilidad": {
+    "tipo": "clasificacion_por_umbral",
+    "variables": [
+      {
+        "clave": "superficie_m2",
+        "unidad": "m²",
+        "umbrales": {
+          "M": 350,
+          "G": 10000
+        },
+        "mayor_estricto_para": "G"
+      },
+      {
+        "clave": "altura_m",
+        "unidad": "m",
+        "umbrales": {
+          "M": 10.5,
+          "G": 16.5
+        },
+        "mayor_estricto_para": "G"
+      }
+    ],
+    "combinacion": "maximo",
+    "referencia": "NOM-031-STPS-2011, numerales 7.1 y 7.2"
+  },
+  "actividades": [
+    {
+      "clave": "excavaciones",
+      "nombre": "Excavaciones"
+    },
+    {
+      "clave": "espacios_confinados",
+      "nombre": "Espacios confinados"
+    },
+    {
+      "clave": "soldadura_corte",
+      "nombre": "Soldadura y corte"
+    },
+    {
+      "clave": "soldadura_espacios_cerrados",
+      "nombre": "Soldadura en espacios cerrados"
+    },
+    {
+      "clave": "trabajos_altura",
+      "nombre": "Trabajos en altura (≥ 1.8 m)"
+    },
+    {
+      "clave": "andamios_suspendidos",
+      "nombre": "Andamios suspendidos"
+    },
+    {
+      "clave": "plataformas_elevacion",
+      "nombre": "Plataformas de elevación"
+    },
+    {
+      "clave": "transporte_materiales",
+      "nombre": "Transporte de materiales"
+    },
+    {
+      "clave": "sandblasteo",
+      "nombre": "Sandblasteo"
+    },
+    {
+      "clave": "pintura_quimicos",
+      "nombre": "Pintura, sandblasteo, sustancias químicas"
+    },
+    {
+      "clave": "uso_maquinaria",
+      "nombre": "Uso de maquinaria"
+    },
+    {
+      "clave": "instalaciones_electricas",
+      "nombre": "Instalaciones eléctricas"
+    },
+    {
+      "clave": "bombeo_concreto",
+      "nombre": "Bombeo de concreto / equipos con mangueras"
+    },
+    {
+      "clave": "generadores_electricos",
+      "nombre": "Generadores eléctricos"
+    },
+    {
+      "clave": "gruas",
+      "nombre": "Grúas"
+    },
+    {
+      "clave": "recipientes_presion",
+      "nombre": "Recipientes a presión / compresores"
+    },
+    {
+      "clave": "herramientas_corte",
+      "nombre": "Herramientas de corte"
+    },
+    {
+      "clave": "campamento",
+      "nombre": "Campamento o alojamiento"
+    },
+    {
+      "clave": "servicios_externos",
+      "nombre": "Servicios preventivos contratados"
+    },
+    {
+      "clave": "trabajos_especificos",
+      "nombre": "Trabajos específicos (demolición, pilotes, cimbra, etc.)"
+    }
+  ],
+  "carpetas": [
+    {
+      "clave": "00",
+      "titulo": "00 Datos generales",
+      "orden": 1
+    },
+    {
+      "clave": "05",
+      "titulo": "05 Obligaciones del patrón",
+      "orden": 2
+    },
+    {
+      "clave": "06",
+      "titulo": "06 Obligaciones de los trabajadores",
+      "orden": 3
+    },
+    {
+      "clave": "08",
+      "titulo": "08 Análisis de riesgos",
+      "orden": 4
+    },
+    {
+      "clave": "09",
+      "titulo": "09 Sistema de SST",
+      "orden": 5
+    },
+    {
+      "clave": "10",
+      "titulo": "10 EPP",
+      "orden": 6
+    },
+    {
+      "clave": "11",
+      "titulo": "11 Excavaciones",
+      "orden": 7
+    },
+    {
+      "clave": "12",
+      "titulo": "12 Espacios confinados",
+      "orden": 8
+    },
+    {
+      "clave": "13",
+      "titulo": "13 Soldadura y corte",
+      "orden": 9
+    },
+    {
+      "clave": "14",
+      "titulo": "14 Trabajos en altura",
+      "orden": 10
+    },
+    {
+      "clave": "15",
+      "titulo": "15 Transporte de materiales",
+      "orden": 11
+    },
+    {
+      "clave": "16",
+      "titulo": "16 Trabajos específicos",
+      "orden": 12
+    },
+    {
+      "clave": "17",
+      "titulo": "17 Maquinaria y equipo",
+      "orden": 13
+    },
+    {
+      "clave": "18",
+      "titulo": "18 Herramientas",
+      "orden": 14
+    },
+    {
+      "clave": "19",
+      "titulo": "19 Emergencias",
+      "orden": 15
+    },
+    {
+      "clave": "20",
+      "titulo": "20 Capacitación",
+      "orden": 16
+    },
+    {
+      "clave": "21",
+      "titulo": "21 Accidentes",
+      "orden": 17
+    },
+    {
+      "clave": "22-23",
+      "titulo": "22–23 Evaluación de la conformidad",
+      "orden": 18
+    },
+    {
+      "clave": "nom-relacionadas",
+      "titulo": "NOM relacionadas",
+      "orden": 19
+    },
+    {
+      "clave": "servicios-para-el-personal",
+      "titulo": "Servicios para el personal",
+      "orden": 20
+    }
+  ],
+  "requisitos": [
+    {
+      "codigo": "D-001",
+      "carpeta": "00",
+      "numeral": "5.1 / 7.1 / 7.2",
+      "texto": "Clasificación del tamaño de la obra (superficie en m² y altura en m, Tabla 1)",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al alta de la obra; actualizar si cambia superficie o altura"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Ficha de obra con superficie (m²), altura (m) y clasificación resultante",
+      "notas": "Si las variables caen en categorías distintas, se toma la mayor (7.2). Evidencia exigida en 23.3.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-002",
+      "carpeta": "00",
+      "numeral": "5.28",
+      "texto": "Expediente documental disponible para la autoridad laboral",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "permanente",
+        "cada_dias": null,
+        "texto": "Permanente, durante toda la obra"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Carpeta STPS exportable (ZIP + índice PDF)",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-003",
+      "carpeta": "00",
+      "numeral": "—",
+      "texto": "Licencia de construcción, registro patronal IMSS de la obra, planos y relación de contratistas",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "unica",
+        "cada_dias": null,
+        "texto": "Al alta de la obra"
+      },
+      "fuente_periodicidad": "Recomendación CRECÍ (TODO-VALIDAR)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Copias digitalizadas",
+      "notas": "No los exige la NOM-031; útiles para el expediente. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-004",
+      "carpeta": "05",
+      "numeral": "5.2",
+      "texto": "Descripción de actividades, riesgos y medidas de seguridad antes y durante la obra",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar y actualizar durante la ejecución"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Documento descriptivo firmado",
+      "notas": "Solo obra pequeña (en mediana y grande lo sustituye el análisis de riesgos).",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-005",
+      "carpeta": "08",
+      "numeral": "5.3 a) / 8.1 / 8.3",
+      "texto": "Análisis de riesgos potenciales de la obra: actividades y oficios, condiciones de instalaciones, estado de maquinaria y herramientas, peligros, exposición, jerarquización y medidas",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar; actualizar al cambiar actividades"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Análisis firmado por el responsable de la obra",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-006",
+      "carpeta": "08",
+      "numeral": "5.3 b) / 8.2 / 8.3",
+      "texto": "Análisis de riesgos potenciales por cada etapa de la obra (incluye instructivos, causas posibles, exposición, jerarquización y medidas)",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Uno por etapa, antes de iniciarla"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal o Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Un análisis firmado por etapa",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-007",
+      "carpeta": "08",
+      "numeral": "8.3 / 8.3.1",
+      "texto": "Matriz de jerarquización frecuencia (A–E) × severidad (I–IV), Tablas 2 a 4; riesgos graves atendidos primero",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Con cada análisis de riesgos"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Matriz anexa al análisis",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-008",
+      "carpeta": "09",
+      "numeral": "5.4 / 9.1",
+      "texto": "Política de seguridad y salud en el trabajo de la obra",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "unica",
+        "cada_dias": null,
+        "texto": "Antes de iniciar la obra"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Política firmada y difundida",
+      "notas": "9.1 a) a f) se exigen antes del inicio de la obra.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-009",
+      "carpeta": "09",
+      "numeral": "9.1",
+      "texto": "Programa de seguridad y salud en la obra con medidas de control por riesgo",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar; revisar por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Programa firmado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-010",
+      "carpeta": "09",
+      "numeral": "9.2 a) / 9.3",
+      "texto": "Información sobre medidas de control e instructivos de seguridad por actividad",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada actividad"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivos aprobados",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-011",
+      "carpeta": "09",
+      "numeral": "9.2 / 9.3",
+      "texto": "Programa de supervisión de seguridad en la obra (por etapa en obra grande)",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar; por etapa en obra grande"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Programa y registros de recorridos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-012",
+      "carpeta": "09",
+      "numeral": "9.2 / 9.3",
+      "texto": "Instructivo de acceso y control de personal: horarios, entrada y salida, EPP, rutas de evacuación (trabajadores, subcontratistas, proveedores, visitantes)",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivo y registro diario de accesos",
+      "notas": "El registro diario de accesos es recomendación; la norma pide el instructivo.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-013",
+      "carpeta": "09",
+      "numeral": "9.2 / 9.3",
+      "texto": "Manual de primeros auxilios",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Manual aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-014",
+      "carpeta": "09",
+      "numeral": "9.3",
+      "texto": "Descripción de la obra: superficie total (m²), proyecto ejecutivo, ubicación, entorno e instalaciones provisionales",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Documento descriptivo",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-015",
+      "carpeta": "09",
+      "numeral": "9.3",
+      "texto": "Organigrama de la obra con responsabilidades en seguridad y salud",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar; actualizar con cambios de personal"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Organigrama vigente",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-016",
+      "carpeta": "09",
+      "numeral": "5.21 / 9.4",
+      "texto": "Autorización por escrito para trabajos peligrosos: trabajador, tipo de trabajo y lugar, fecha y hora de inicio y término, medidas de seguridad, nombre y firma de quien autoriza",
+      "tipo": "Autorización",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada trabajo peligroso"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente) o Patrón / representante legal",
+      "evidencia_esperada": "Permiso digital firmado (módulo 9.4)",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-017",
+      "carpeta": "09",
+      "numeral": "5.5",
+      "texto": "Programa de revisión y mantenimiento preventivo de maquinaria y equipo",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 365,
+        "texto": "Anual o por duración de obra, con fechas por unidad"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Programa vigente",
+      "notas": "Ver también 17.2.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-018",
+      "carpeta": "09",
+      "numeral": "5.6 a)",
+      "texto": "Procedimiento de seguridad para revisión y mantenimiento de herramientas y equipos",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-019",
+      "carpeta": "09",
+      "numeral": "5.6 b)",
+      "texto": "Procedimiento de seguridad para instalación, uso y mantenimiento de instalaciones eléctricas provisionales y permanentes",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-020",
+      "carpeta": "09",
+      "numeral": "5.7 a)",
+      "texto": "Instrucciones de seguridad para relleno y compactación, cimbra y manejo de concreto",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada actividad"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivos aprobados",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-021",
+      "carpeta": "09",
+      "numeral": "5.7 b)",
+      "texto": "Instrucciones de seguridad para trabajos peligrosos",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada trabajo peligroso"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivos aprobados",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-022",
+      "carpeta": "10",
+      "numeral": "5.8 / 10.1 / 10.2",
+      "texto": "Matriz de EPP básico por puesto (Tabla 5) y específico por trabajo peligroso (o análisis conforme a NOM-017)",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al inicio; actualizar al cambiar puestos o riesgos"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Matriz de EPP por puesto",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-023",
+      "carpeta": "10",
+      "numeral": "5.9",
+      "texto": "Procedimiento de uso, revisión, reposición, limpieza, mantenimiento, resguardo y disposición final del EPP",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-024",
+      "carpeta": "10",
+      "numeral": "5.8 / NOM-017",
+      "texto": "Registro de entrega de EPP firmado por cada trabajador",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "En cada entrega y reposición"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Trabajador (acuse)",
+      "evidencia_esperada": "Formatos de entrega firmados",
+      "notas": "Práctica derivada de NOM-017-STPS-2008. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-025",
+      "carpeta": "10",
+      "numeral": "5.10",
+      "texto": "Supervisión del uso de EPP",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "permanente",
+        "cada_dias": null,
+        "texto": "Continua; registro en recorridos"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Checklist de inspección de EPP con fotos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-026",
+      "carpeta": "10",
+      "numeral": "5.10 / 10",
+      "texto": "Instructivo de EPP para visitantes (casco como mínimo, más EPP según exposición)",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivo de visitantes y registro de entrega",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-027",
+      "carpeta": "10",
+      "numeral": "10.3",
+      "texto": "Certificados de EPP (organismo acreditado) o garantía del fabricante",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por cada modelo de EPP adquirido"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "—",
+      "evidencia_esperada": "Certificados o fichas técnicas",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-028",
+      "carpeta": "11",
+      "numeral": "11.1 a)",
+      "texto": "Estudio de mecánica de suelos",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "excavaciones"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de excavar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Especialista externo",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Estudio firmado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-029",
+      "carpeta": "11",
+      "numeral": "11.1",
+      "texto": "Análisis de riesgos de excavación: servicios cercanos, clima, profundidad, estabilización de taludes, equipo, explosivos, extracción y acarreo",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "excavaciones"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de excavar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Análisis firmado (según 8.1 u 8.2)",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-030",
+      "carpeta": "11",
+      "numeral": "11.2 o)",
+      "texto": "Estudio de distancia de seguridad al borde de la zanja",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "excavaciones"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de excavar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Especialista externo",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Estudio",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-031",
+      "carpeta": "11",
+      "numeral": "11.2 a) b)",
+      "texto": "Inspección del sitio, taludes y sistemas de estabilización (ademes)",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "excavaciones"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 1,
+        "texto": "Al iniciar y terminar cada jornada; tras lluvia intensa, paso de maquinaria pesada o evento de riesgo"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Checklist de inspección con fotos",
+      "notas": "La norma exige la inspección, no un formato; el registro es para demostrarla.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-032",
+      "carpeta": "12",
+      "numeral": "12.1",
+      "texto": "Análisis de riesgos de la actividad en espacio confinado (incluye efectos de la concentración de O₂)",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada trabajo"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Análisis firmado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-033",
+      "carpeta": "12",
+      "numeral": "12.2 a)",
+      "texto": "Procedimientos de seguridad para actividades, equipos y herramientas en el espacio confinado",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-034",
+      "carpeta": "12",
+      "numeral": "12.2 b) / n)",
+      "texto": "Procedimiento de muestreo de atmósfera y registro de mediciones (O₂ en %, inflamables, tóxicos)",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "permanente",
+        "cada_dias": null,
+        "texto": "Antes de entrar y de forma continua durante el trabajo"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Registro de mediciones",
+      "notas": "Equipo con suministro de aire si O₂ ≤ 19.5 % (12.2).",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-035",
+      "carpeta": "12",
+      "numeral": "12.2 c)",
+      "texto": "Plan de trabajo específico para condiciones atmosféricas adversas",
+      "tipo": "Plan",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Plan aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-036",
+      "carpeta": "12",
+      "numeral": "12.2 d) / 12.4",
+      "texto": "Plan de rescate, analizado con el personal que entra y con el de relevo",
+      "tipo": "Plan",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada trabajo"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Plan y lista de asistencia de su revisión",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-037",
+      "carpeta": "12",
+      "numeral": "12.2 l) / 12.3",
+      "texto": "Autorización de entrada: lugar, fecha, nombres y firmas de quienes entran, responsable del área y quien autoriza",
+      "tipo": "Autorización",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Cada entrada"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Autorización firmada",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-038",
+      "carpeta": "12",
+      "numeral": "12.2 m)",
+      "texto": "Registro de tiempos de permanencia de cada trabajador",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "espacios_confinados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Cada entrada y salida"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Vigía en el exterior",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Bitácora de entrada y salida",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-039",
+      "carpeta": "13",
+      "numeral": "5.11 / 13",
+      "texto": "Cumplimiento de NOM-027-STPS-2008 (análisis de riesgos, procedimientos, autorización de trabajos en caliente)",
+      "tipo": "Autorización",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "soldadura_corte"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada trabajo en caliente"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Permisos de trabajo en caliente",
+      "notas": "NOM-031 remite a NOM-027.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-040",
+      "carpeta": "13",
+      "numeral": "13.1.2 h)",
+      "texto": "Monitoreo de atmósfera con explosímetro en espacios cerrados",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "soldadura_espacios_cerrados"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes y durante el trabajo"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Registro de mediciones",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-041",
+      "carpeta": "13",
+      "numeral": "13",
+      "texto": "Inspección de cilindros, mangueras, reguladores y equipo de soldar",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "soldadura_corte"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada uso"
+      },
+      "fuente_periodicidad": "Recomendación CRECÍ (TODO-VALIDAR)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Checklist",
+      "notas": "TODO-VALIDAR periodicidad.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-042",
+      "carpeta": "14",
+      "numeral": "5.11 / 14.1",
+      "texto": "Cumplimiento de NOM-009-STPS-2011 y designación de supervisor capacitado en protección contra caídas",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "trabajos_altura"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Designación y constancia del supervisor",
+      "notas": "La altura de 1.8 m viene de NOM-009. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-043",
+      "carpeta": "14",
+      "numeral": "14.1.1 d)",
+      "texto": "Registro de daños o desperfectos en sistemas y equipos de protección contra caídas, con reporte inmediato",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "trabajos_altura"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Inmediato, al detectar el daño"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Reporte con fotos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-044",
+      "carpeta": "14",
+      "numeral": "14.1.1 e)",
+      "texto": "Registros de revisiones de andamios, anclajes, líneas de vida y arneses, disponibles en obra",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "trabajos_altura"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada uso (TODO-VALIDAR)"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Checklists de inspección",
+      "notas": "La norma pide el registro sin fijar periodicidad.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-045",
+      "carpeta": "14",
+      "numeral": "14.1.3 a)",
+      "texto": "Prueba de carga de andamios suspendidos",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "andamios_suspendidos"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar trabajos en cada andamio"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Registro de la prueba (carga en kg)",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-046",
+      "carpeta": "14",
+      "numeral": "14.1.5 b)",
+      "texto": "Tarjeta de condición de uso de plataformas de elevación (fecha y nombre de quien revisó)",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "plataformas_elevacion"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "En cada revisión"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Foto de la tarjeta",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-047",
+      "carpeta": "14",
+      "numeral": "14.1.5",
+      "texto": "Constancia de capacitación de operadores de plataformas de elevación",
+      "tipo": "Constancia",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "plataformas_elevacion"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de operar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de capacitación",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "DC-3",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-048",
+      "carpeta": "15",
+      "numeral": "15.1",
+      "texto": "Control de permisos de trabajo para transporte de materiales",
+      "tipo": "Autorización",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "transporte_materiales"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por cada transportista o maniobra"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Permisos emitidos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-049",
+      "carpeta": "15",
+      "numeral": "15.2 c)",
+      "texto": "Manual del usuario en español a bordo del vehículo (carga, descarga, maniobras)",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "transporte_materiales"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "permanente",
+        "cada_dias": null,
+        "texto": "Permanente, a bordo"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Contratista / subcontratista",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Foto o copia del manual",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-050",
+      "carpeta": "15",
+      "numeral": "15.2 g)",
+      "texto": "Bitácora de revisión de mecánica, frenos, luces, llantas y dispositivos de seguridad",
+      "tipo": "Bitácora",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "transporte_materiales"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 1,
+        "texto": "Periódica (TODO-VALIDAR: sugerido diaria antes de operar)"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Bitácora por vehículo",
+      "notas": null,
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-051",
+      "carpeta": "15",
+      "numeral": "15.5",
+      "texto": "Programa de revisión y mantenimiento de vehículos y equipos de transporte",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "transporte_materiales"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 365,
+        "texto": "Anual o por duración de obra"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Programa y registros",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-052",
+      "carpeta": "15",
+      "numeral": "15",
+      "texto": "Licencias vigentes de los operadores",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "transporte_materiales"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al ingreso y al vencer"
+      },
+      "fuente_periodicidad": "Recomendación CRECÍ (TODO-VALIDAR)",
+      "elabora_sugerido": "Contratista / subcontratista",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Copia de licencia",
+      "notas": "TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-053",
+      "carpeta": "16",
+      "numeral": "16 / 5.7",
+      "texto": "Instructivos por trabajo específico (demolición, pilotes, cimbra, concreto, albañilería, pintura, sandblasteo, vidrios, instalaciones eléctricas)",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "trabajos_especificos"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada actividad"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivos aprobados",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-054",
+      "carpeta": "16",
+      "numeral": "16.6 d)",
+      "texto": "Procedimiento de bloqueo de energía con tarjetas y candados",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "instalaciones_electricas"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de intervenir"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento y registro de bloqueos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-055",
+      "carpeta": "16",
+      "numeral": "16.10 a)",
+      "texto": "Relación actualizada del personal que maneja equipo de chorro de arena",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "sandblasteo"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Actualizar con cada alta o baja"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Listado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-056",
+      "carpeta": "16",
+      "numeral": "16.10 b)",
+      "texto": "Revisión y prueba del equipo de chorro de arena",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "sandblasteo"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada uso"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Checklist",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-057",
+      "carpeta": "16",
+      "numeral": "16.10 d.5) / 16.11 b)",
+      "texto": "Hojas de datos de seguridad (HDS) de pinturas, solventes y sustancias, e información a trabajadores",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "pintura_quimicos"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al ingresar cada sustancia"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "HDS y lista de asistencia",
+      "notas": "Formato de HDS según NOM-018-STPS-2015.",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-058",
+      "carpeta": "16",
+      "numeral": "16.12 b)",
+      "texto": "Revisión de mangueras antes de abrir la válvula",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "bombeo_concreto"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada operación"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Checklist",
+      "notas": "TODO-VALIDAR el alcance de 16.12.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-059",
+      "carpeta": "17",
+      "numeral": "17.1",
+      "texto": "Inventario actualizado de maquinaria y equipo por unidad: identificación, uso, riesgos y controles, zona de trabajo, combustible o energía",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al ingreso o salida de cada unidad"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Inventario",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-060",
+      "carpeta": "17",
+      "numeral": "17.2",
+      "texto": "Programa de mantenimiento por unidad con fechas y rutinas, incluidos dispositivos de seguridad, firmado",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Según programa del fabricante; registro por cada servicio"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Programa y registros firmados",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-061",
+      "carpeta": "17",
+      "numeral": "17.3",
+      "texto": "Procedimientos de mantenimiento con bloqueo y etiquetado de energía y autorización por escrito",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada mantenimiento"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento y autorizaciones",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-062",
+      "carpeta": "17",
+      "numeral": "17.4.1 t)",
+      "texto": "Autorización por escrito a cada operador de maquinaria",
+      "tipo": "Autorización",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "uso_maquinaria"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por operador, antes de operar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Autorización firmada",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-063",
+      "carpeta": "17",
+      "numeral": "17.4.1 d)",
+      "texto": "Revisión de neumáticos (abombamientos, grietas, presión)",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "uso_maquinaria"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 1,
+        "texto": "Al inicio de cada jornada"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Checklist diario",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-064",
+      "carpeta": "17",
+      "numeral": "17.4.3",
+      "texto": "Verificación de generadores: bloqueo antes de arrancar, puesta a tierra, diferencial de 300 mA, acceso restringido a tableros",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "generadores_electricos"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de arrancar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Checklist",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-065",
+      "carpeta": "17",
+      "numeral": "17.4.5 h) l)",
+      "texto": "Código de señales para maniobras de grúa y prueba de equilibrio (izar la carga 0.10 a 0.15 m)",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "gruas"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada maniobra"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimiento y registro de maniobra",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-066",
+      "carpeta": "17",
+      "numeral": "5.13 / 5.14",
+      "texto": "Protecciones de maquinaria (NOM-004) y autorizaciones de recipientes a presión y generadores de vapor (NOM-020)",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "recipientes_presion"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Según NOM-020"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Autorizaciones y fotos de guardas",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-067",
+      "carpeta": "18",
+      "numeral": "18.1 a)",
+      "texto": "Instrucciones de uso, revisión, mantenimiento y resguardo de herramientas",
+      "tipo": "Instructivo",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Instructivo aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-068",
+      "carpeta": "18",
+      "numeral": "18.1 r)",
+      "texto": "Programa escrito de inspección y registro del mantenimiento de herramientas",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Según programa; registro por inspección"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Programa y registros",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-069",
+      "carpeta": "18",
+      "numeral": "18.3 d)",
+      "texto": "Prueba de resonancia de discos de corte",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [],
+        "actividades": [
+          "herramientas_corte"
+        ]
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de montar cada disco"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Operador / trabajador designado",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Checklist",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-070",
+      "carpeta": "19",
+      "numeral": "5.16 a) / 19.1",
+      "texto": "Plan de emergencia: acciones (incluye primeros auxilios), responsable, recursos (botiquín) y teléfonos de bomberos, hospitales, policía y rescate",
+      "tipo": "Plan",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar; actualizar por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Plan y directorio visible",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-071",
+      "carpeta": "19",
+      "numeral": "5.16 b) / 19.2",
+      "texto": "Procedimiento de comunicación interna y externa, directorio del responsable, instrucciones de evacuación, combate de incendios y primeros auxilios",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de iniciar"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Plan aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-072",
+      "carpeta": "19",
+      "numeral": "5.16 c) / 19.3",
+      "texto": "Plan de emergencia por etapa: alcance, responsables, recursos, capacitación, EPP de emergencia, evaluación del plan",
+      "tipo": "Plan",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Plan aprobado",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-073",
+      "carpeta": "19",
+      "numeral": "19.3",
+      "texto": "Análisis de riesgos internos y externos (incluidos fenómenos naturales), rutas de evacuación, puntos de reunión y zonas de seguridad",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Análisis y plano",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-074",
+      "carpeta": "19",
+      "numeral": "19.3",
+      "texto": "Procedimientos de alertamiento, paro de maquinaria, evacuación, evaluación de daños y retorno a la operación",
+      "tipo": "Procedimiento",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Procedimientos aprobados",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-075",
+      "carpeta": "19",
+      "numeral": "19.3",
+      "texto": "Constitución de brigadas (evacuación, primeros auxilios, incendios) con puestos y responsabilidades",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al inicio y con cambios de personal"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Coordinador de brigadas",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Acta de brigadas y constancias",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-076",
+      "carpeta": "19",
+      "numeral": "19.3",
+      "texto": "Simulacros: periodicidad y tipo definidos en el plan; reporte de cada simulacro",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 365,
+        "texto": "Según el plan; al menos 1 al año (NOM-002)"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Coordinador de brigadas",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Reporte con fotos y tiempos",
+      "notas": "Periodicidad mínima tomada de NOM-002-STPS-2010. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-077",
+      "carpeta": "19",
+      "numeral": "5.12 / NOM-002",
+      "texto": "Inventario y ubicación de extintores, y revisión mensual",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 365,
+        "texto": "Revisión mensual; mantenimiento anual"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Inventario, plano y checklist mensual",
+      "notas": "Periodicidades de NOM-002-STPS-2010. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-078",
+      "carpeta": "20",
+      "numeral": "5.17 / 20.1 / 20.2",
+      "texto": "Programa de capacitación por etapa: riesgos, manejo seguro de maquinaria, herramientas y sustancias, medidas de seguridad y EPP (NOM-017 cap. 7)",
+      "tipo": "Programa",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de capacitación",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Programa, listas de asistencia y DC-3",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-079",
+      "carpeta": "20",
+      "numeral": "20.3",
+      "texto": "Información a trabajadores sobre trabajos peligrosos antes de iniciarlos",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "M"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Antes de cada trabajo peligroso"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Lista de asistencia",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-080",
+      "carpeta": "20",
+      "numeral": "20.4",
+      "texto": "Pláticas de prevención, protección y control, e instructivos por actividad",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "M"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 7,
+        "texto": "Periódica (TODO-VALIDAR: sugerido semanal)"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Listas de asistencia",
+      "notas": null,
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-081",
+      "carpeta": "20",
+      "numeral": "5.18",
+      "texto": "Información a contratistas, subcontratistas y proveedores sobre los riesgos de su etapa",
+      "tipo": "Constancia",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al ingreso de cada contratista y por etapa"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Contratista / subcontratista",
+      "evidencia_esperada": "Constancias firmadas",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-082",
+      "carpeta": "20",
+      "numeral": "—",
+      "texto": "Constancias de competencias DC-3 por trabajador y curso",
+      "tipo": "Constancia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por curso"
+      },
+      "fuente_periodicidad": "Recomendación CRECÍ (TODO-VALIDAR)",
+      "elabora_sugerido": "Responsable de capacitación",
+      "aprueba_sugerido": "Agente capacitador",
+      "evidencia_esperada": "DC-3 digitalizadas",
+      "notas": "Formato de la STPS para capacitación; no lo exige la NOM-031 por nombre. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-083",
+      "carpeta": "06",
+      "numeral": "6",
+      "texto": "Constancia de que el trabajador conoce y acepta las reglas de seguridad de la obra",
+      "tipo": "Constancia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al ingreso"
+      },
+      "fuente_periodicidad": "Recomendación CRECÍ (TODO-VALIDAR)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Trabajador",
+      "evidencia_esperada": "Constancia firmada",
+      "notas": "El cap. 6 fija obligaciones; la constancia es para demostrarlas. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-084",
+      "carpeta": "21",
+      "numeral": "5.26 / NOM-021",
+      "texto": "Aviso de accidentes y enfermedades de trabajo a la STPS",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por evento, en el plazo de NOM-021 (TODO-VALIDAR: 72 h)"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Avisos presentados (ST-7 o equivalente)",
+      "notas": null,
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-085",
+      "carpeta": "21",
+      "numeral": "5.27 / 21.1",
+      "texto": "Registro de accidentes: tipo, índices de frecuencia y gravedad, comportamiento por actividad y etapa, seguimiento de medidas",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 30,
+        "texto": "Por evento; consolidado mensual"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Registro y estadísticas",
+      "notas": "5.27 lo limita a M y G; TODO-VALIDAR si aplica también a P.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-086",
+      "carpeta": "21",
+      "numeral": "21.2",
+      "texto": "Investigación de cada accidente: datos del accidentado, causas (actos y condiciones), consecuencias, secuencia, evaluación, antecedentes, resultado y propuestas",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Por evento"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Investigación firmada",
+      "notas": "TODO-VALIDAR aplicabilidad.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-087",
+      "carpeta": "nom-relacionadas",
+      "numeral": "5.19 / NOM-019",
+      "texto": "Acta de integración de la Comisión de Seguridad e Higiene",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al iniciar la obra; actualizar con cambios de integrantes"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Comisión de Seguridad e Higiene",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Acta firmada",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-088",
+      "carpeta": "nom-relacionadas",
+      "numeral": "5.19 / NOM-019",
+      "texto": "Programa anual de recorridos y actas de recorridos de verificación",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 90,
+        "texto": "Recorridos al menos cada 3 meses"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Comisión de Seguridad e Higiene",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Programa y actas",
+      "notas": "Periodicidad de NOM-019-STPS-2011. TODO-VALIDAR para obras cortas.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-089",
+      "carpeta": "nom-relacionadas",
+      "numeral": "5.20 / NOM-030",
+      "texto": "Designación del responsable de servicios preventivos, diagnóstico y programa de SST",
+      "tipo": "Documento",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 365,
+        "texto": "Al iniciar; programa anual"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Designación, diagnóstico y programa",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-090",
+      "carpeta": "nom-relacionadas",
+      "numeral": "5.15 / NOM-026",
+      "texto": "Señalización de seguridad por etapa y de uso de EPP",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al iniciar cada etapa"
+      },
+      "fuente_periodicidad": "Norma relacionada",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Plano de señalización y fotos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-091",
+      "carpeta": "nom-relacionadas",
+      "numeral": "5.22",
+      "texto": "Permisos de trabajo a contratistas, subcontratistas y proveedores",
+      "tipo": "Autorización",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al ingreso de cada contratista"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Responsable de la obra (residente)",
+      "evidencia_esperada": "Permisos emitidos",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-092",
+      "carpeta": "servicios-para-el-personal",
+      "numeral": "5.23",
+      "texto": "Lugar higiénico para consumir alimentos",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al iniciar; verificar en recorridos"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Fotos e inspección",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-093",
+      "carpeta": "servicios-para-el-personal",
+      "numeral": "5.24",
+      "texto": "Agua potable y servicios sanitarios provisionales",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al iniciar; verificar en recorridos"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Fotos, contrato de sanitarios e inspección",
+      "notas": "Cantidad de sanitarios por trabajador: no la fija la NOM-031. TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-094",
+      "carpeta": "servicios-para-el-personal",
+      "numeral": "5.25",
+      "texto": "Alojamiento o campamento conforme a normas de salud, si existe",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "evento",
+        "cada_dias": null,
+        "texto": "Al iniciar; verificar en recorridos"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Responsable de la obra (residente)",
+      "aprueba_sugerido": "Responsable de SST (servicios preventivos)",
+      "evidencia_esperada": "Fotos e inspección",
+      "notas": null,
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-095",
+      "carpeta": "22-23",
+      "numeral": "22.4 / 22.5 / 23.2",
+      "texto": "Dictamen de unidad de verificación (opcional), vigencia de 2 años o la duración de la obra si es menor",
+      "tipo": "Evidencia",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 730,
+        "texto": "Cada 2 años o una vez por obra"
+      },
+      "fuente_periodicidad": "NOM-031 (explícita)",
+      "elabora_sugerido": "Unidad de verificación (opcional)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Dictamen vigente",
+      "notas": "La verificación por tercero es voluntaria (22.1).",
+      "todo_validar": false,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    },
+    {
+      "codigo": "D-096",
+      "carpeta": "22-23",
+      "numeral": "—",
+      "texto": "Auditoría interna de cumplimiento NOM-031",
+      "tipo": "Registro",
+      "aplicabilidad": {
+        "tamanos": [
+          "P",
+          "M",
+          "G"
+        ],
+        "actividades": []
+      },
+      "periodicidad": {
+        "tipo": "periodica",
+        "cada_dias": 90,
+        "texto": "Trimestral (sugerido)"
+      },
+      "fuente_periodicidad": "Recomendación CRECÍ (TODO-VALIDAR)",
+      "elabora_sugerido": "Responsable de SST (servicios preventivos)",
+      "aprueba_sugerido": "Patrón / representante legal",
+      "evidencia_esperada": "Informe y plan de acciones",
+      "notas": "TODO-VALIDAR.",
+      "todo_validar": true,
+      "validacion": "Validado",
+      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
+      "publicable": true
+    }
+  ]
+}
