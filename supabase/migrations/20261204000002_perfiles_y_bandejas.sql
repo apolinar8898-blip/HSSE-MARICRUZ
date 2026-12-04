@@ -8,6 +8,7 @@ begin
   return new;
 end $$;
 
+drop trigger if exists nuevo_usuario on auth.users;
 create trigger nuevo_usuario after insert on auth.users
   for each row execute function public.tg_nuevo_usuario();
 
