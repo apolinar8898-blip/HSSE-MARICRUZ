@@ -53,9 +53,13 @@ export default async function Panel() {
 
 function PanelCatalogo() {
   const total = NOM031.requisitos.length;
+  const validados = NOM031.requisitos.filter((r) => r.publicable).length;
   const tarjetas = [
-    { etiqueta: "Requisitos en el catálogo", valor: total },
-    { etiqueta: "Validados por la especialista", valor: NOM031.requisitos.filter((r) => r.publicable).length },
+    { etiqueta: "Criterios en el catálogo (borrador)", valor: total },
+    // Nunca se presenta un conteo de "validados" mientras la especialista no haya validado ninguno.
+    validados > 0
+      ? { etiqueta: "Validados por la especialista", valor: validados }
+      : { etiqueta: "Pendientes de validación por la especialista", valor: total },
     { etiqueta: "Carpetas (numerales)", valor: NOM031.carpetas.length },
     { etiqueta: "Se activan por actividad de riesgo", valor: NOM031.requisitos.filter((r) => r.aplicabilidad.actividades.length > 0).length },
   ];
@@ -63,7 +67,7 @@ function PanelCatalogo() {
     <div className="space-y-6">
       <div>
         <h1 className="text-2xl font-semibold">Panel</h1>
-        <p className="text-text-muted">Catálogo {NOM031.norma.clave} cargado. Conecta Supabase e inicia sesión para ver tus obras.</p>
+        <p className="text-text-muted">Catálogo {NOM031.norma.clave} en borrador: aún no lo valida la especialista. Inicia sesión para ver tus obras.</p>
       </div>
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         {tarjetas.map((t) => (

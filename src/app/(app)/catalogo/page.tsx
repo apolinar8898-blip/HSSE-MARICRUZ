@@ -8,6 +8,13 @@ export default function Catalogo() {
         <h1 className="text-2xl font-semibold">{NOM031.norma.clave}</h1>
         <p className="text-text-muted">{NOM031.norma.titulo} · DOF {NOM031.norma.fecha_dof.split("-").reverse().join("/")}</p>
       </div>
+      {NOM031.requisitos.some((r) => !r.publicable) && (
+        <p className="rounded-[6px] border border-warning bg-surface px-3 py-2">
+          <Badge tono="alerta">Borrador</Badge>{" "}
+          {NOM031.requisitos.filter((r) => !r.publicable).length} de {NOM031.requisitos.length} criterios aún no los valida la
+          especialista. No deben presentarse a clientes como revisados.
+        </p>
+      )}
       {NOM031.carpetas.map((c) => {
         const reqs = NOM031.requisitos.filter((r) => r.carpeta === c.clave);
         return (
@@ -22,7 +29,7 @@ export default function Catalogo() {
               <tbody>
                 {reqs.map((r) => (
                   <tr key={r.codigo} className="border-t border-border align-top">
-                    <td className="tabular px-4 py-2 whitespace-nowrap">{r.codigo}</td>
+                    <td className="tabular px-4 py-2 whitespace-nowrap">{r.codigo}{!r.publicable && <div><Badge tono="alerta">Sin validar</Badge></div>}</td>
                     <td className="py-2 pr-3 whitespace-nowrap">{r.numeral}</td>
                     <td className="py-2 pr-3">{r.texto}</td>
                     <td className="py-2 pr-3 whitespace-nowrap">

@@ -241,9 +241,9 @@
       "evidencia_esperada": "Ficha de obra con superficie (m²), altura (m) y clasificación resultante",
       "notas": "Si las variables caen en categorías distintas, se toma la mayor (7.2). Evidencia exigida en 23.3.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-002",
@@ -270,9 +270,9 @@
       "evidencia_esperada": "Carpeta STPS exportable (ZIP + índice PDF)",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-003",
@@ -299,9 +299,9 @@
       "evidencia_esperada": "Copias digitalizadas",
       "notas": "No los exige la NOM-031; útiles para el expediente. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-004",
@@ -326,9 +326,9 @@
       "evidencia_esperada": "Documento descriptivo firmado",
       "notas": "Solo obra pequeña (en mediana y grande lo sustituye el análisis de riesgos).",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-005",
@@ -353,9 +353,9 @@
       "evidencia_esperada": "Análisis firmado por el responsable de la obra",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-006",
@@ -380,9 +380,9 @@
       "evidencia_esperada": "Un análisis firmado por etapa",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-007",
@@ -408,9 +408,9 @@
       "evidencia_esperada": "Matriz anexa al análisis",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-008",
@@ -436,9 +436,9 @@
       "evidencia_esperada": "Política firmada y difundida",
       "notas": "9.1 a) a f) se exigen antes del inicio de la obra.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-009",
@@ -464,9 +464,9 @@
       "evidencia_esperada": "Programa firmado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-010",
@@ -492,9 +492,9 @@
       "evidencia_esperada": "Instructivos aprobados",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-011",
@@ -520,9 +520,9 @@
       "evidencia_esperada": "Programa y registros de recorridos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-012",
@@ -548,9 +548,9 @@
       "evidencia_esperada": "Instructivo y registro diario de accesos",
       "notas": "El registro diario de accesos es recomendación; la norma pide el instructivo.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-013",
@@ -576,9 +576,9 @@
       "evidencia_esperada": "Manual aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-014",
@@ -603,9 +603,9 @@
       "evidencia_esperada": "Documento descriptivo",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-015",
@@ -630,9 +630,9 @@
       "evidencia_esperada": "Organigrama vigente",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-016",
@@ -658,9 +658,9 @@
       "evidencia_esperada": "Permiso digital firmado (módulo 9.4)",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-017",
@@ -686,9 +686,9 @@
       "evidencia_esperada": "Programa vigente",
       "notas": "Ver también 17.2.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-018",
@@ -714,9 +714,9 @@
       "evidencia_esperada": "Procedimiento aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-019",
@@ -742,9 +742,9 @@
       "evidencia_esperada": "Procedimiento aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-020",
@@ -770,9 +770,9 @@
       "evidencia_esperada": "Instructivos aprobados",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-021",
@@ -798,9 +798,9 @@
       "evidencia_esperada": "Instructivos aprobados",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-022",
@@ -827,9 +827,9 @@
       "evidencia_esperada": "Matriz de EPP por puesto",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-023",
@@ -856,9 +856,9 @@
       "evidencia_esperada": "Procedimiento aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-024",
@@ -885,9 +885,9 @@
       "evidencia_esperada": "Formatos de entrega firmados",
       "notas": "Práctica derivada de NOM-017-STPS-2008. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-025",
@@ -914,9 +914,9 @@
       "evidencia_esperada": "Checklist de inspección de EPP con fotos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-026",
@@ -942,9 +942,9 @@
       "evidencia_esperada": "Instructivo de visitantes y registro de entrega",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-027",
@@ -971,9 +971,9 @@
       "evidencia_esperada": "Certificados o fichas técnicas",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-028",
@@ -998,9 +998,9 @@
       "evidencia_esperada": "Estudio firmado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-029",
@@ -1025,9 +1025,9 @@
       "evidencia_esperada": "Análisis firmado (según 8.1 u 8.2)",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-030",
@@ -1052,9 +1052,9 @@
       "evidencia_esperada": "Estudio",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-031",
@@ -1079,9 +1079,9 @@
       "evidencia_esperada": "Checklist de inspección con fotos",
       "notas": "La norma exige la inspección, no un formato; el registro es para demostrarla.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-032",
@@ -1106,9 +1106,9 @@
       "evidencia_esperada": "Análisis firmado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-033",
@@ -1133,9 +1133,9 @@
       "evidencia_esperada": "Procedimiento aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-034",
@@ -1160,9 +1160,9 @@
       "evidencia_esperada": "Registro de mediciones",
       "notas": "Equipo con suministro de aire si O₂ ≤ 19.5 % (12.2).",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-035",
@@ -1187,9 +1187,9 @@
       "evidencia_esperada": "Plan aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-036",
@@ -1214,9 +1214,9 @@
       "evidencia_esperada": "Plan y lista de asistencia de su revisión",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-037",
@@ -1241,9 +1241,9 @@
       "evidencia_esperada": "Autorización firmada",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-038",
@@ -1268,9 +1268,9 @@
       "evidencia_esperada": "Bitácora de entrada y salida",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-039",
@@ -1295,9 +1295,9 @@
       "evidencia_esperada": "Permisos de trabajo en caliente",
       "notas": "NOM-031 remite a NOM-027.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-040",
@@ -1322,9 +1322,9 @@
       "evidencia_esperada": "Registro de mediciones",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-041",
@@ -1349,9 +1349,9 @@
       "evidencia_esperada": "Checklist",
       "notas": "TODO-VALIDAR periodicidad.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-042",
@@ -1376,9 +1376,9 @@
       "evidencia_esperada": "Designación y constancia del supervisor",
       "notas": "La altura de 1.8 m viene de NOM-009. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-043",
@@ -1403,9 +1403,9 @@
       "evidencia_esperada": "Reporte con fotos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-044",
@@ -1430,9 +1430,9 @@
       "evidencia_esperada": "Checklists de inspección",
       "notas": "La norma pide el registro sin fijar periodicidad.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-045",
@@ -1457,9 +1457,9 @@
       "evidencia_esperada": "Registro de la prueba (carga en kg)",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-046",
@@ -1484,9 +1484,9 @@
       "evidencia_esperada": "Foto de la tarjeta",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-047",
@@ -1511,9 +1511,9 @@
       "evidencia_esperada": "DC-3",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-048",
@@ -1538,9 +1538,9 @@
       "evidencia_esperada": "Permisos emitidos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-049",
@@ -1565,9 +1565,9 @@
       "evidencia_esperada": "Foto o copia del manual",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-050",
@@ -1592,9 +1592,9 @@
       "evidencia_esperada": "Bitácora por vehículo",
       "notas": null,
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-051",
@@ -1619,9 +1619,9 @@
       "evidencia_esperada": "Programa y registros",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-052",
@@ -1646,9 +1646,9 @@
       "evidencia_esperada": "Copia de licencia",
       "notas": "TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-053",
@@ -1673,9 +1673,9 @@
       "evidencia_esperada": "Instructivos aprobados",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-054",
@@ -1700,9 +1700,9 @@
       "evidencia_esperada": "Procedimiento y registro de bloqueos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-055",
@@ -1727,9 +1727,9 @@
       "evidencia_esperada": "Listado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-056",
@@ -1754,9 +1754,9 @@
       "evidencia_esperada": "Checklist",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-057",
@@ -1781,9 +1781,9 @@
       "evidencia_esperada": "HDS y lista de asistencia",
       "notas": "Formato de HDS según NOM-018-STPS-2015.",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-058",
@@ -1808,9 +1808,9 @@
       "evidencia_esperada": "Checklist",
       "notas": "TODO-VALIDAR el alcance de 16.12.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-059",
@@ -1836,9 +1836,9 @@
       "evidencia_esperada": "Inventario",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-060",
@@ -1864,9 +1864,9 @@
       "evidencia_esperada": "Programa y registros firmados",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-061",
@@ -1892,9 +1892,9 @@
       "evidencia_esperada": "Procedimiento y autorizaciones",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-062",
@@ -1919,9 +1919,9 @@
       "evidencia_esperada": "Autorización firmada",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-063",
@@ -1946,9 +1946,9 @@
       "evidencia_esperada": "Checklist diario",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-064",
@@ -1973,9 +1973,9 @@
       "evidencia_esperada": "Checklist",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-065",
@@ -2000,9 +2000,9 @@
       "evidencia_esperada": "Procedimiento y registro de maniobra",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-066",
@@ -2027,9 +2027,9 @@
       "evidencia_esperada": "Autorizaciones y fotos de guardas",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-067",
@@ -2056,9 +2056,9 @@
       "evidencia_esperada": "Instructivo aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-068",
@@ -2085,9 +2085,9 @@
       "evidencia_esperada": "Programa y registros",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-069",
@@ -2112,9 +2112,9 @@
       "evidencia_esperada": "Checklist",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-070",
@@ -2141,9 +2141,9 @@
       "evidencia_esperada": "Plan y directorio visible",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-071",
@@ -2169,9 +2169,9 @@
       "evidencia_esperada": "Plan aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-072",
@@ -2196,9 +2196,9 @@
       "evidencia_esperada": "Plan aprobado",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-073",
@@ -2223,9 +2223,9 @@
       "evidencia_esperada": "Análisis y plano",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-074",
@@ -2250,9 +2250,9 @@
       "evidencia_esperada": "Procedimientos aprobados",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-075",
@@ -2277,9 +2277,9 @@
       "evidencia_esperada": "Acta de brigadas y constancias",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-076",
@@ -2304,9 +2304,9 @@
       "evidencia_esperada": "Reporte con fotos y tiempos",
       "notas": "Periodicidad mínima tomada de NOM-002-STPS-2010. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-077",
@@ -2333,9 +2333,9 @@
       "evidencia_esperada": "Inventario, plano y checklist mensual",
       "notas": "Periodicidades de NOM-002-STPS-2010. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-078",
@@ -2360,9 +2360,9 @@
       "evidencia_esperada": "Programa, listas de asistencia y DC-3",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-079",
@@ -2387,9 +2387,9 @@
       "evidencia_esperada": "Lista de asistencia",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-080",
@@ -2414,9 +2414,9 @@
       "evidencia_esperada": "Listas de asistencia",
       "notas": null,
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-081",
@@ -2442,9 +2442,9 @@
       "evidencia_esperada": "Constancias firmadas",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-082",
@@ -2471,9 +2471,9 @@
       "evidencia_esperada": "DC-3 digitalizadas",
       "notas": "Formato de la STPS para capacitación; no lo exige la NOM-031 por nombre. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-083",
@@ -2500,9 +2500,9 @@
       "evidencia_esperada": "Constancia firmada",
       "notas": "El cap. 6 fija obligaciones; la constancia es para demostrarlas. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-084",
@@ -2529,9 +2529,9 @@
       "evidencia_esperada": "Avisos presentados (ST-7 o equivalente)",
       "notas": null,
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-085",
@@ -2557,9 +2557,9 @@
       "evidencia_esperada": "Registro y estadísticas",
       "notas": "5.27 lo limita a M y G; TODO-VALIDAR si aplica también a P.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-086",
@@ -2585,9 +2585,9 @@
       "evidencia_esperada": "Investigación firmada",
       "notas": "TODO-VALIDAR aplicabilidad.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-087",
@@ -2614,9 +2614,9 @@
       "evidencia_esperada": "Acta firmada",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-088",
@@ -2643,9 +2643,9 @@
       "evidencia_esperada": "Programa y actas",
       "notas": "Periodicidad de NOM-019-STPS-2011. TODO-VALIDAR para obras cortas.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-089",
@@ -2672,9 +2672,9 @@
       "evidencia_esperada": "Designación, diagnóstico y programa",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-090",
@@ -2701,9 +2701,9 @@
       "evidencia_esperada": "Plano de señalización y fotos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-091",
@@ -2730,9 +2730,9 @@
       "evidencia_esperada": "Permisos emitidos",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-092",
@@ -2759,9 +2759,9 @@
       "evidencia_esperada": "Fotos e inspección",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-093",
@@ -2788,9 +2788,9 @@
       "evidencia_esperada": "Fotos, contrato de sanitarios e inspección",
       "notas": "Cantidad de sanitarios por trabajador: no la fija la NOM-031. TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-094",
@@ -2815,9 +2815,9 @@
       "evidencia_esperada": "Fotos e inspección",
       "notas": null,
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-095",
@@ -2844,9 +2844,9 @@
       "evidencia_esperada": "Dictamen vigente",
       "notas": "La verificación por tercero es voluntaria (22.1).",
       "todo_validar": false,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     },
     {
       "codigo": "D-096",
@@ -2873,9 +2873,9 @@
       "evidencia_esperada": "Informe y plan de acciones",
       "notas": "TODO-VALIDAR.",
       "todo_validar": true,
-      "validacion": "Validado",
-      "comentario_especialista": "Confirmado por Maricruz (vía Apo), 04/12/2026",
-      "publicable": true
+      "validacion": "Pendiente",
+      "comentario_especialista": null,
+      "publicable": false
     }
   ]
 }

@@ -29,7 +29,8 @@ export interface FilaChecklist {
   proximo_vencimiento: string | null;
   requisitos: {
     id: string; codigo: string; numeral: string | null; texto: string; evidencia_esperada: string | null;
-    periodicidad: { texto: string }; carpeta_id: string;
+    periodicidad: { texto: string } | null; carpeta_id: string; publicable: boolean;
+    metodo_pec: string | null; capitulo: string | null;
   };
 }
 
@@ -84,7 +85,7 @@ export async function checklistDeObra(obraId: string) {
   const supabase = await supabaseServidor();
   const { data, error } = await supabase
     .from("cumplimiento_requisito")
-    .select("id, aplica, estado, justificacion, proximo_vencimiento, requisitos(id, codigo, numeral, texto, evidencia_esperada, periodicidad, carpeta_id)")
+    .select("id, aplica, estado, justificacion, proximo_vencimiento, requisitos(id, codigo, numeral, texto, evidencia_esperada, periodicidad, carpeta_id, publicable, metodo_pec, capitulo)")
     .eq("obra_id", obraId)
     .eq("aplica", true);
   if (error) throw error;

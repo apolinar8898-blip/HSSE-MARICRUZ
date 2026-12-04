@@ -31,6 +31,21 @@ insert into public.membresias (usuario_id, rol, alcance_tipo, alcance_id, expira
   ('00000000-0000-0000-0000-00000000000e', 'admin_empresa', 'empresa', '20000000-0000-0000-0000-00000000000b', null),
   ('00000000-0000-0000-0000-00000000000f', 'auditor', 'obra', '30000000-0000-0000-0000-0000000000a1', now() - interval '1 day');
 
+-- 0. Ningún criterio validado: una empresa real no recibe nada; una demo recibe todo marcado sin validar.
+do $$ begin
+  assert (select count(*) from public.requisitos where publicable) = 0, 'la semilla no trae nada validado';
+  assert (select count(*) from public.cumplimiento_requisito) = 0, 'obras reales sin criterios validados quedan vacías';
+end $$;
+update public.empresas set es_demo = true where razon_social = 'Constructora B';
+select public.sincronizar_requisitos_obra('30000000-0000-0000-0000-0000000000b1');
+do $$ begin
+  assert (select count(*) from public.cumplimiento_requisito where obra_id = '30000000-0000-0000-0000-0000000000b1') > 0,
+    'la empresa demo sí recibe criterios sin validar';
+end $$;
+-- Para el resto de las pruebas se simula que la especialista validó todo.
+update public.requisitos set publicable = true, validacion = 'Validado';
+select public.resincronizar_todas_las_obras();
+
 -- 1. Clasificación automática (7.1 y 7.2)
 do $$ begin
   assert (select clasificacion from public.obras where nombre = 'Torre A') = 'grande', '4200 m² y 18 m debe ser grande';
@@ -45,12 +60,12 @@ declare antes int; con_excavacion int; pequena int;
 begin
   select count(*) into antes from public.cumplimiento_requisito
     where obra_id = '30000000-0000-0000-0000-0000000000a1' and aplica;
-  assert antes = (select count(*) from public.requisitos where aplicabilidad->'tamanos' ? 'G'), 'aplicables de obra grande';
+  assert antes = (select count(*) from public.requisitos where deleted_at is null and aplicabilidad->'tamanos' ? 'G'), 'aplicables de obra grande';
   update public.obras set actividades_riesgo = array['excavaciones'] where nombre = 'Torre A';
   select count(*) into con_excavacion from public.cumplimiento_requisito
     where obra_id = '30000000-0000-0000-0000-0000000000a1' and aplica;
   assert con_excavacion = antes + (select count(*) from public.requisitos
-    where aplicabilidad->'actividades' ? 'excavaciones'), 'declarar excavaciones activa sus requisitos';
+    where deleted_at is null and aplicabilidad->'actividades' ? 'excavaciones'), 'declarar excavaciones activa sus requisitos';
   update public.obras set superficie_m2 = 100, altura_m = 3 where nombre = 'Torre A';
   select count(*) into pequena from public.cumplimiento_requisito
     where obra_id = '30000000-0000-0000-0000-0000000000a1' and aplica;

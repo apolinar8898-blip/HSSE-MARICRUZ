@@ -41,7 +41,7 @@ export function AsistenteAlta({ empresas, organizaciones, actividades }: {
   const medidasOk = obra.superficie_m2 !== "" && obra.altura_m !== "" && sup >= 0 && alt >= 0;
   const clasif = medidasOk ? clasificarObra(sup, alt) : null;
   const aplicables = useMemo(
-    () => (clasif ? NOM031.requisitos.filter((r) => r.publicable && requisitoAplica(r.aplicabilidad, clasif, acts)).length : 0),
+    () => (clasif ? NOM031.requisitos.filter((r) => requisitoAplica(r.aplicabilidad, clasif, acts)).length : 0),
     [clasif, acts],
   );
 
@@ -163,7 +163,8 @@ export function AsistenteAlta({ empresas, organizaciones, actividades }: {
 
         {clasif && paso >= 1 && (
           <p className="rounded-[6px] bg-bg px-3 py-2 text-text-muted">
-            Con estos datos la obra tendrá <span className="tabular font-semibold text-text">{aplicables}</span> requisitos aplicables de la NOM-031.
+            Con estos datos le aplican <span className="tabular font-semibold text-text">{aplicables}</span> criterios del catálogo NOM-031
+            (borrador). Las obras de clientes solo reciben los criterios que la especialista ya validó.
           </p>
         )}
         {error && <p className="text-danger">{error}</p>}

@@ -10,7 +10,8 @@ export function ClasificadorObra() {
   const [actividades, setActividades] = useState<string[]>([]);
 
   const clasif = useMemo(() => clasificarObra(Math.max(0, superficie || 0), Math.max(0, altura || 0)), [superficie, altura]);
-  const aplicables = NOM031.requisitos.filter((r) => r.publicable && requisitoAplica(r.aplicabilidad, clasif, actividades));
+  const aplicables = NOM031.requisitos.filter((r) => requisitoAplica(r.aplicabilidad, clasif, actividades));
+  const sinValidar = aplicables.filter((r) => !r.publicable).length;
 
   const campo = "w-full rounded-[6px] border border-border bg-surface px-3 py-2 tabular";
   return (
@@ -40,7 +41,8 @@ export function ClasificadorObra() {
       <div className="flex items-center gap-3 border-t border-border pt-4">
         <span>Clasificación:</span>
         <Badge tono={clasif === "grande" ? "peligro" : clasif === "mediana" ? "alerta" : "ok"}>{ETIQUETA_CLASIFICACION[clasif]}</Badge>
-        <span className="text-text-muted">· <span className="tabular">{aplicables.length}</span> requisitos aplicables</span>
+        <span className="text-text-muted">· <span className="tabular">{aplicables.length}</span> criterios aplicables
+          {sinValidar > 0 && <> (<span className="tabular">{sinValidar}</span> sin validar por la especialista)</>}</span>
       </div>
     </div>
   );

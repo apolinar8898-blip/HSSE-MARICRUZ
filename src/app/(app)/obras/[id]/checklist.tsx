@@ -4,6 +4,7 @@ import { ChevronDown, ChevronRight } from "lucide-react";
 import type { Carpeta, EstadoCumplimiento, FilaChecklist } from "@/lib/datos";
 import { actualizarCumplimiento } from "@/lib/acciones/obras";
 import { Avance, ETIQUETA_CUMPLIMIENTO, EstadoReq } from "@/components/estados";
+import { Badge } from "@/components/badge";
 import { campo } from "@/components/tarjeta";
 
 export function Checklist({ obraId, carpetas, filas, pctCarpeta, puedeEditar }: {
@@ -57,10 +58,11 @@ function FilaRequisito({ fila, obraId, puedeEditar }: { fila: FilaChecklist; obr
 
   return (
     <div className="grid grid-cols-[6rem_1fr_16rem] gap-3 border-t border-border px-4 py-3 first:border-t-0">
-      <div className="tabular text-text-muted">{r.codigo}<div className="text-xs">{r.numeral}</div></div>
+      <div className="tabular text-text-muted">{r.codigo}<div className="text-xs">{r.numeral}</div>
+        {!r.publicable && <div className="mt-1"><Badge tono="alerta">Sin validar</Badge></div>}</div>
       <div>
         <div>{r.texto}</div>
-        <div className="mt-1 text-xs text-text-muted">Evidencia: {r.evidencia_esperada ?? "—"} · Periodicidad: {r.periodicidad.texto}</div>
+        <div className="mt-1 text-xs text-text-muted">Evidencia: {r.evidencia_esperada ?? "—"}{r.metodo_pec && <> · Método PEC: {r.metodo_pec}</>}{r.periodicidad?.texto && <> · Periodicidad: {r.periodicidad.texto}</>}</div>
         {(estado === "no_aplica" || fila.justificacion) && (
           <textarea className={`${campo} mt-2`} rows={2} placeholder="Justificación (obligatoria para No aplica)"
             value={justif} disabled={!puedeEditar} onChange={(e) => setJustif(e.target.value)} />
